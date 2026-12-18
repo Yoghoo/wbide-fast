@@ -19,3 +19,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+-------------------------------------------------------------------------------
+Scope: this license covers only the patch files, scripts and documentation
+written for this project (the patch/ directory, README.md and this file).
+It does NOT cover original/WBIDE.EXE or patched/WBIDEFST.EXE, which are
+copyrighted by Winbond Electronics Corp. See THIRD_PARTY_NOTICE.md.

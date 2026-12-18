@@ -1,0 +1,15 @@
+# Binary patch for Winbond W83C759A-B IDE DOS driver WBIDE.EXE v2.06-01 (Apr-23-1996)
+#
+# Original : WBIDE.EXE    22713 bytes
+#            SHA-256 ce3e43ccbda895b6d3bbf6262f0737ec8900e12c56a233342f1d0b70a229d5b8
+#            MD5     5bbd0616c5628e210e7c1c98bd2cbf90
+# Patched  : WBIDEFST.EXE 22713 bytes
+#            SHA-256 a8e29d5c2a8ca3b853bb38d0b1d444cc09ef67d5bc2a1ce8ee445cd7a7f270da
+#            MD5     257e6a1386b4c2a070ac9daa0f59d3e7
+#
+# Format: file offset (hex) : original byte -> new byte   (same layout as DOS "FC /B")
+# Code offset = file offset - 200h (MZ header size)
+
+00001D91: 10 04   ; default channel-probe timeout 16 -> 4 (~4 s -> ~1 s)
+00001F56: 34 31   ; on-screen text "about 4 secs" -> "about 1 secs"
+000028BD: 06 24   ; slave status 00h = no drive (skip IDENTIFY and its ~8 s timeout)
