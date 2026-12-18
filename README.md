@@ -1,8 +1,7 @@
 # wbide-fast
 
-A 3-byte patch that cuts the boot-time drive detection of the Winbond
-W83759A and W83759AF (any revision) IDE DOS driver (`WBIDE.EXE` v2.06-01) from 12+ seconds 
-to about 1 second.
+A 3-byte patch that cuts the boot-time drive detection of the Winbond W83759AF (any revision) 
+IDE DOS driver (`WBIDE.EXE` v2.06-01) from 12+ seconds to about 1 second.
 
 Tested on an Edom International 486VL3 (MV026 rev. C) motherboard with a Winbond VLB W83759AF
 (revision B) multi-I/O card and a CF card as the only drive (primary master).
